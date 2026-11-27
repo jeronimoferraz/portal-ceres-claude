@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portal-ceres": {
+      "type": "http",
+      "url": "https://membros.ceresmeneghetti.com.br/mcp"
+    }
+  }
+}
