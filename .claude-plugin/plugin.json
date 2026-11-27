@@ -5,6 +5,8 @@
   "description": "Conecta o Claude ao Portal Ceres: plano de ação, entregas, encontros, materiais, formulários e arquivos preparados pela equipe da consultoria Ceres Meneghetti.",
   "author": { "name": "Ceres Meneghetti", "url": "https://membros.ceresmeneghetti.com.br" },
   "homepage": "https://assistente.ceresmeneghetti.com.br",
+  "privacyPolicyUrl": "https://assistente.ceresmeneghetti.com.br/privacidade",
+  "icon": "assets/icone-ceres.png",
   "license": "MIT",
   "keywords": ["portal", "consultoria", "plano de ação", "mentoria"]
 }
