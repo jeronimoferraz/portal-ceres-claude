@@ -8,6 +8,7 @@ Plugin para clientes da consultoria e mentoria de **Ceres Meneghetti**. Ele cone
 
 - Abrir a conversa com um resumo do Portal: prioridades da semana, entregas e encontros recentes, formulários pendentes e recomendações da equipe.
 - Ler o plano de ação, marcar passos e mover ações quando a cliente pedir.
+- Com a permissão opcional de conversas de revisão, enviar à equipe Ceres o texto confirmado pela cliente, avisar quando houver resposta e marcar as respostas apresentadas como lidas.
 - Ler entregas, resumos de encontros, materiais e arquivos de texto, como guias, PRDs e skills que a equipe preparou.
 - Preencher rascunhos de formulários. O envio continua com a cliente, no Portal.
 - Gerar um link temporário, válido por 10 minutos, para baixar um arquivo e usá-lo no computador da cliente, sempre com a confirmação dela.
